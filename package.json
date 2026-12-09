@@ -1,0 +1,19 @@
+{
+  "name": "emissor-nfse-mei",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Emite NFS-e de MEI no Emissor Nacional a partir de um .env",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "checar": "node src/index.js checar",
+    "revisar": "node src/index.js revisar",
+    "emitir": "node src/index.js emitir",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}
